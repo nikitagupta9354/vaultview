@@ -2,11 +2,9 @@
   "name": "vaultview",
   "private": true,
   "scripts": {
-    "install:all": "npm i && npm i --prefix server && npm i --prefix client",
-    "dev": "concurrently -n api,web -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
-    "build": "npm run build --prefix client",
-    "start": "npm start --prefix server",
-    "start": "node index.js"
-  },
+  "start": "vite",
+  "dev": "vite",
+  "build": "vite build"
+},
   "devDependencies": { "concurrently": "^8.2.2" }
 }
